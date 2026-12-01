@@ -1,16 +1,16 @@
 !!!RT#: erc01
-!!!page:153
-!!!OTL:J'ai trop grand peur des loups
-!!!OPR:The Ermatinger Collection of Voyageur Songs (c.1830)
-!!!COM:Anonymous
-!!!PDT:1954
-!!!OCL:Edward Ermatinger; Marius Barbeau
-!!!MDT:c. 1818-1828
-!!!PPR:University of Illinois Press
-!!!verovio:header encoded
-!!!PUB:Marius Barber
-!!!verovio:header encoded
-!!!header-center:J'ai trop grand peur des loups
+!!!page: 153
+!!!OTL: J'ai trop grand peur des loups
+!!!OPR: The Ermatinger Collection of Voyageur Songs (c.1830)
+!!!COM: Anonymous
+!!!PDT: 1954
+!!!OCL: Edward Ermatinger; Marius Barbeau
+!!!MDT: c. 1818-1828
+!!!PPR: University of Illinois Press
+!!!PUB: Marius Barber
+!!!verovio: header encoded
+!!!verovio: header encoded
+!!!header-center: J'ai trop grand peur des loups
 **kern	**text
 *clefG2	*
 *k[f#]	*
@@ -19,87 +19,89 @@
 =1	=1
 *	*v:1
 *	*pline:1
-(r*	*
-8r	*
 8d	M'en
 =2	=2
 8g	re-
-8a	ve-
-8b	nant
+8a	-ve-
+8b	-nant
 8b	de
 =3	=3
 16aL	Bou-
-16gJ	*
-8b	lan
-8a	ger
+16gJ	.
+8b	-lan-
+8a	-ger
+*	*pline:1r
 8b	M'en
 =4	=4 
 8g	re-
-8a	ve-
-8b	nant
+8a	-ve-
+8b	-nant
 8b	de
 =5	=5
 16aL	Bou-
-16gJ	*
-8b	lang-
-8a	er,
+16gJ	.
+8b	-lan-
+8a	-ger,
+*	*pline:2
 8d	Dans
+!!LO:PB:g=original
 =6	=6 
 8g	mon
 8a	che-
-8b	min
+8b	-min
 8b	j'ai
 =7	=7
 *M1/4	*
 8a	ren-
-8g	con
+8g	-con-
 =8	=8
 *M2/4	*
-8e	tré
+8e	-tré
+*	*rline:R1
+*	*refrain
+*	*italic
+!!LO:TX:a:B:t=Refrain
 8g	Vous
 8f#	m'a-
-16eL	mu
-16dJ	*
+16eL	-mu-
+16dJ	.
 =9	=9
-4g	sez
-8a	tou-
-16g	*
-16a	*
+4g	-sez
+8aL	tou-
+16g	.
+16aJ	.
 =10	=10
-4b	jours.
-8a	Ja
+4b	-jours.
+*	*rline:R2
+8a	Ja-
 !	!sic:tie to connect the eighth to the sixteenth notes
-16gL	mais
-16aJ	*
+16gL	-mais
+16aJ	.
+!!LO:PB:g=original
 =11	=11
 8b	je
 8b	m'en
 8a	i-
-8g	rai
+8g	-rai
 =12	=12
 8e	chez
 8g	nous,
+*	*rline:R3
 8f#	J'ai
 16eL	trop
-16dJ	*
+16dJ	.
 =13	=13
 4g	grand
 8a	peur
 16gL	des
-16aJ	*
+16aJ	.
 =14	=14
 4.g	loups.
-8d	2.Dans
-==	==
-8g	mon
-8a	che-
-8b	min
-8b	j'ai.
 *	*Xitalic
-=15	=15
+*	*Xrefrain
+=:|	=:|
 !!!EED1:Christie Watts
 !!!EEV1:2026/11/28
 !!!EED2:Ève Poudrier
-!!!EEV2:2026/11/19
-
-
+!!!EEV2:2026/11/30
+!!!RNB: Inital rests have been deleted and only verse 1 is transcribed, with the last bar completed the first incomplete measure. Breath mark was not encoded as it was rendered unnecessary. The word "Refrain" was added to locate the repeated text.
