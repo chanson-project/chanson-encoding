@@ -1,0 +1,106 @@
+!!!id: mb154
+!!!page: 465-466
+!!!COM: Anonymous
+!!!LYR: Anonymous
+!!!OCL: Marius Barbeau
+!!!PTL@@FR: Le Rossignol y Chante
+!!!OTL@@FR: Beau voyageur
+!!!PPR: Ministère du Nord Canadien et des Resources Nationales, Musée National du Canada
+!!!PDT: 1962
+**kern	**text
+*clefG2	*
+*k[f#,c#]	*
+*e:	*
+*M3/4	*
+*	*v:1
+*	*pline:1h1
+=1	=1
+!!LO:TX:omd:tempo:a:t=[quarter]=86
+8.eL	Quand
+16f#J	.
+4g	le
+4f#	sol-
+=2	=2
+*M2/4	*
+32f#L	-dat
+32g	.
+!fixed dots below	!
+[8.eJ	.
+4e]	.
+=3	=3
+*M3/4	*
+16eL	ar-
+16d	.
+!fixed dots below	!
+8eJ	.
+4g	-riv[e]
+4b/	en
+=4	=4
+(24bL	vil-
+24a	.
+12g#	.
+12aJ)	.
+2b/	-le,
+*	*pline:1h2
+!!LO:PB:g=original
+=:|!5	=:|!5
+4b	Bien
+32bL	mal
+32a	.
+!fixed dots below	!
+8.bJ\	.
+8cc#L	chaus-
+8bJ	.
+=6	=6
+(4b/	-sé,
+8..aL	.
+16g	.
+8f#	.
+8gJ)	.
+=7	=7
+4a	bien
+8gL	mal
+8f#J	.
+8eL	vê-
+8f#J	.
+=8	=8
+32aL	-tu:
+[32g	.
+!fixed dots below	!
+8g.J]	.
+4.f#	.
+8r	.
+*	*pline:2h1
+!!LO:PB:g=original
+=9	=9
+4b	–Pau-
+4b	-vre
+8cc#L	sol-
+8bJ	.
+=10	=10
+!fixed dots below	!
+8.bL	-dat,
+32cc#	.
+32bJ	.
+(8.aL	.
+32g	.
+8f#	.
+8gJ)	.
+*	*pline:2h2
+=11	=11
+4a	d'où
+32bL	re-
+32a	.
+!fixed dots below	!
+8.bJ	.
+4g	-viens--
+=12	=12
+(8f#L	tu?
+8gJ	.
+4.e)	.
+8r	.
+==	==
+*-	*-
+!!!RNB: Removed some dots, since the values didn't match the time sigs
+!!!EED1: Samuel Boone
+!!!EEV1: 2026/12/03
