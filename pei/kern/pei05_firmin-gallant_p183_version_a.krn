@@ -16,7 +16,7 @@
 *k[f#]	*
 *G:	*
 *M6/8	*
-*	*pline:1h1
+*	*pline:1
 =0	=0
 !!LO:TX:a:t=([quarter.]=108)
 4d	Oh!
@@ -39,7 +39,8 @@
 =4	=4
 *M8/8	*
 4.d	prie,
-4r	.
+4r
+*	*pline:2
 4d	Oh!
 8d	nous
 !!LO:PB:g=original
@@ -63,6 +64,7 @@
 *M8/8	*
 4.d	vie.
 4r	.
+*	*pline:3
 4a	"Et
 8a	vous
 !!LO:PB:g=original
@@ -86,6 +88,7 @@
 *M8/8	*
 4.f#	cieux
 4r	.
+*	*pline:4h1
 4d	Par
 8c	vous
 !!LO:PB:g=original
@@ -99,6 +102,7 @@
 *M9/8	*
 4.g	-è-
 4.d	-res,
+*	*pline:4h2
 4g	ar-
 8b/	-ra-
 =15	=15
