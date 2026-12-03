@@ -1,0 +1,164 @@
+!!!id: mb156b
+!!!page: 469-470
+!!!COM: Anonymous
+!!!LYR: Anonymous
+!!!OCL: Marius Barbeau
+!!!PTL@@FR: Le Rossignol y Chante
+!!!OTL@@FR: Nous étions trois marins
+!!!PPR: Ministère du Nord Canadien et des Resources Nationales, Musée National du Canada
+!!!PDT: 1962
+**kern	**text
+*clefG2	*
+*k[f#,c#,g#]	*
+*f#:	*
+*M2/4	*
+*	*v:1
+*	*pline:1h1
+!!LO:TX:omd:tempo:a:t=[quarter]=80
+4cc#	Nous
+=1	=1
+8aL	é-
+8g#J	.
+8f#L	-tions
+8g#J	.
+=2	=2
+2a	trois
+=3	=3
+!upward scoop before following note	!
+8.bL	gar-
+16aJ	.
+4g#	-çons,
+*	*pline:1h1r
+=4	=4
+!upward scoop before following note	!
+4b	Nous
+!upward scoop before following note	!
+4cc#	é-
+=5	=5
+8.aL	-tions
+16g#J	.
+8.f#L	trois
+16g#J	.
+!!LO:PB:g=original
+=6	=6
+2a^	gar-
+=7	=7
+!upward scoop before following note	!
+8.bL	-çons,
+16aJ	.
+[4g#	.
+=8	=8
+4g#],	.
+*	*pline:1h2
+4e	Tous
+=9	=9
+4.a	les
+8b/	trois
+=10	=10
+32cc#L	ca-
+32a	.
+8.cc#J	.
+4dd	-pi-
+=11	=11
+4cc#	-tai-
+4a	-nes,
+*	*refrain
+*	*italic
+=12	=12
+!staccatissimo on following note	!
+8f#'	Là!
+8r	.
+*	*Xitalic
+*	*Xrefrain
+*	*pline:1h2r
+32f#L	Tous
+32gn	.
+8.f#J	.
+!!LO:PB:g=original
+=13	=13
+!upward scoop before following note	!
+4dd	les
+4cc#	trois
+=14	=14
+(8cc#L	ca-
+8bJ)	.
+(8cc#L	-pi-
+8aJ)/	.
+=15	=15
+(4a	-tai-
+8f#L)	.
+8g#J	.
+=16	=16
+4a;	-nes.
+=||	=||
+*	*v:2
+*	*pline:3h1
+8aL	Le
+8cc#J/	.
+=17	=17
+8aL	vent
+8gnJ	.
+8f#L	nous
+8g#J	.
+=18	=18
+2a	é-
+=19	=19
+!upward scoop before following note	!
+!corrected following double dot to single dot	!
+4.b/	-tait
+16aL	.
+16g#J	.
+=20	=20
+4b	bon,
+*	*pline:3h1r
+!upward scoop before following note	!
+4cc#	Le
+!!LO:PB:g=original
+=21	=21
+8.aL	vent
+16g#J	.
+8f#L	nous
+8g#J	.
+=22	=22
+2a	é-
+=23	=23
+4b/	-tait
+24cc#L	.
+24b	.
+24a	.
+8g#J	.
+=24	=24
+!staccatissimo on following note	!
+8a'	bon.
+8r	.
+*	*pline:3h2
+4e	La
+=25	=25
+4.a	mer
+8b	nous
+=26	=26
+4cc#	est
+16ddL	con-
+16cc#	.
+8ddJ	.
+=27	=27
+4..cc#	-trai-
+16a	-re,
+*	*refrain
+*	*italic
+=28	=28
+!staccatissimo on following note	!
+8f#'	Là!
+8r	.
+*	*Xitalic
+*	*Xrefrain
+*	*pline:3h2r
+4f#	La
+=29	=29
+!upward scoop before following note	!
+4..dd	mer
+16cc#	nous…
+==	==
+*-	*-
+!!!EED1: Samuel Boone
+!!!EEV1: 2026/12/03
