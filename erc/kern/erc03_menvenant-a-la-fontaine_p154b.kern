@@ -1,87 +1,97 @@
-!!!OTL@@FR: M’envoient à la fontaine
+!!!id: erc03
+!!!page: 154b
+!!!file-name: erc03_menvenant-a-la-fontaine_p154b
+!!!OTL@@FR: M’envenant à la fontaine
 !!!COM: Anonymous (traditional)
 !!!OCL: Edward Ermatinger
-!!!id:erc03
-!!!page: 154
 !!!COM: Anonymous
 !!!LYR: Anonymous
 !!!OCL: Edward Ermatinger, Marius Barbeau
-!!!PDT: 1954
 !!!OPR: The Ermatinger Collection of Voyageur Songs (c. 1830)
+!!!PED: Barbeau, Marius
+!!!PDT: 1954
 !!!verovio: breaks encoded
 !!!verovio: minLastJustification 0
-**kern	**text
-*clefG2	*
-*M2/4	*
-*	*v:1
-*	*pline:1h1
-cc4	Quand
-=1	.
-a8	j'é-
-!	!sic:extra apostrophe in original
-cc8	-tais
-ee8	chez
-dd16L	mon
-cc16J	.
-=2	.
-b8	pè-
-dd8	-re,
-*	*pline:1h2
-cc4	pe-
-=3	.
-a8	-tit[e]
-!	!sic: Barbeau omitted this word in Ermatinger transcription
-cc8	et
-ee8	Jea-
-dd16L	-net-
-cc16J	.
-!!LO:LB:g=z
-=4	.
-b4	-ton,
-*	*pline:2h1
-dd4	m'en-
-=5	.
-dd8	-voie
-cc8	à
-ee8	la
-cc8	fon-
-=6	.
-a8	-tai-
-dd8	-ne,
-*	*pline:2h1
-cc8	pour
-a8	pê-
-=7	.
-e8	-cher
-a8	du
-b8L	pois-
-cc8J	.
-!!LO:LB:g=z
-=9	.
-a4	-son.
-*	*rline:R3
-cc8	La
-cc16	vi-
-b16	-o-
-=10	.
-a8	-let-
-cc8	-te
-dd4	don-
-=11	.
-ee4	-dén',
-*	*rline:R3v
-ee8	la
-dd16	vi-
-cc16	-o-
-=12	.
-b8	-let-
-dd8	-te
-cc4	don-
-=13	.
-a4	-dé.
-==	==
+**kern	**text	**text	**text
+*clefG2	*	*	*
+*M2/4	*	*	*
+*k[]	*	*	*
+*a:	*	*	*
+*MM60	*	*	*
+*	*v:1	*v:2	*v:3
+*	*pline:1h1	*pline:2h1	*pline:3h1
+{{4cc	Quand	M'en-	.
+=1	.	.	=1
+8a	j'é-	-voie	.
+!	!sic:extra apostrophe in original	!	!
+8cc	-tais	à	.
+8ee	chez	la	.
+16ddL	mon	fon-	.
+16ccJ	.	.	.
+=2	.	.	=2
+8b	pè-	-tai-	.
+8dd}	-re,	-ne,	.
+*	*pline:1h2	*pline:2h2	*pline:3h2
+{4cc	pe-	pour	.
+=3	.	.	=3
+8a	-ti-	pê-		.
+!	!sic: Barbeau omitted this word in Ermatinger transcription	!	!
+8cc	-te	-cher	.
+8ee	Jea-	du	.
+16ddL	-net-	pois-	.
+16ccJ	.	.	.
+!!LO:LB:g=original
+=4	.	.	=4
+4b}}	-ton,	-son	.
+*	*pline:2h1	*pline:3h1	*pline:4h1
+{{4dd	m'en-	La	Par
+=5	.	.	=5
+8dd	-voie	fon-	i-
+8cc	à	-taine	-ci,
+8ee	la	est	il
+8cc	fon-	pro-	y
+=6	.	.	=6
+8a	-tai-	-fun-	pas-
+8dd}	-ne,	-de,	-se
+*	*pline:2h2	*pline: 3h2	*pline:4h2
+{8cc	pour	j'me	trois
+8a	pê-	suis	ca-
+=7	.	.	=7
+8e	-cher	cou-	-va-
+8a	du	lée	-liers
+8bL	pois-	au	ba-
+8ccJ	.	.	.
+!!LO:LB:g=original
+=9	.	.	=9
+4a}}	-son.	fond.	-rons.
+*>Refrain	*>Refrain	*>Refrain	*>Refrain
+*	*rline:R3	*	*
+*	*refrain	*	*
+*	*italic	*	*
+!!LO:TX:a:B:t=Refrain	
+{{8cc	La	.	.
+16cc	vi-	.	.
+16b	-o-	.	.
+=10	.	.	=10
+8a	-let-	.	.
+8cc	-te	.	.
+4dd	don-	.	.
+=11	.	.	=11
+4ee}	-dén',	.	.
+*	*rline:R3v	*	*
+{8ee	la	.	.
+16dd	vi-	.	.
+16cc	-o-	.	.
+=12	.	.	=12
+8b	-let-	.	.
+8dd	-te	.	.
+4cc	don-	.	.
+=13	.	.	=13
+4a}}	-dé.	.	.
+*	*Xitalic	*	*
+==	==	==	==
 !!!EED1:Shannon Rowan
 !!!EEV1:2026/11/17
 !!!EED2: Ève Poudrier
-!!!EEV2: 2026/11/19
+!!!EEV2: 2026/12/04
 !!!RNB: Text underlay adapted to match Ermatinger's original, m. 3. Initial rest deleted to complete the final measure.
