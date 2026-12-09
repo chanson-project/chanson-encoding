@@ -1,0 +1,86 @@
+!!!id: erc02
+!!!page: 153
+!!!OTL: Nous avons déserté
+!!!OPR: The Ermatinger Collection of Voyageur Songs (c.1830)
+!!!COM: Anonymous
+!!!PDT: 1954
+!!!OCL: Ermatinger, Edward; Barbeau, Marius
+!!!MDT: c. 1818-1828
+!!!PPR: University of Illinois Press
+!!!PUB: Marius Barbeau
+!!!verovio: header encoded
+!!!verovio: header encoded
+!!!header-center: Nous avons déserté
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M2/4	*
+*MM60	*
+*	*v:1
+*	*pline:1
+{16g	Nous
+16g	é-
+8b	-tions
+=1	=1
+4dd	trois
+4cc	sol-
+=2	=2
+8dd	-dats
+8b	du
+8g	ré-
+8b	-gi-
+=3	=3
+4dd	-ment
+4cc	d'On-
+=4	=4
+4.b,}	-gé.
+*	*pline:2
+{8b	Pour
+=5	=5
+8b	l'a-
+8dd	-mour
+8b	d'u-
+8dd	-ne
+!!LO:PB:g=original
+=6	=6
+8.dd	fill'
+16cc	nous
+8b	a-
+8dd	-vons
+=7	=7
+8b	dé-
+8g	-ser-
+16bL	-té.
+16aJ}	.
+=8	=8
+*>Refrain	*>Refrain
+*	*rline:1
+*	*refrain
+*	*italic
+{4a	Beau
+8g	fa-
+16bL	-lu-
+16ccJ	.
+=9	=9
+4dd	-ron
+4dd	don-
+=10	=10
+8eeL	-dai-
+8ddJ	.
+8dd	-ne,
+16bL	Ô
+16gJ	.
+=11	=11
+4cc	gai
+8ddL	Don-
+8bJ	.
+=12	=12
+4g}	-dé.
+*	*Xitalic
+*	*Xrefrain
+==	==
+*-	*-
+!!!EED1: Ève Poudrier
+!!!EEV1: 2026/12/09
+!!!RNB: The initial quarter rest and the final breath mark were not encoded as they were unnecessary to the completion of the measure and to the performance.
