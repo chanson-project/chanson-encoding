@@ -1,0 +1,88 @@
+!!!id: mb002c
+!!!page: 19-20
+!!!COM: Anonymous
+!!!LYR: Anonymous
+!!!OCL: Marius Barbeau
+!!!PTL@@FR: Le Rossignol y Chante
+!!!OTL@@FR: Gailonla, gai le rosier
+!!!PPR: Ministère du Nord Canadien et des Resources Nationales, Musée National du Canada
+!!!PDT: 1962
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M2/4	*
+*	*v:1
+*	*pline:1h1
+8g	Par
+8b/	der-
+=1	=1
+4a	-rièr'
+8a	chez
+16gL	ma
+16f#J	.
+=2	=2
+8e	tant[e],
+*	*pline:1h2
+8f#	il
+8g	y a-t--
+8a	un
+=3	=3
+4a	ro-
+8bL	-sier
+16a	.
+16gJ	.
+!!LO:PB:g=original
+=4	=4
+8.g	blanc.
+*	*pline:2h1
+16a	Le
+8a	ros-
+8cc/	-si-
+=5	=5
+8a	-gnol
+8b/	y
+8a	chant[e],
+*	*pline:2h2
+8b/	à
+=6	=6
+8cc	chaqu'
+8a	pe-
+8g	-tit
+8a	mo-
+=7	=7
+4a	-ment.
+!	!assuming that below is a refrain
+*>Refrain	*>Refrain
+*	*refrain
+*	*italic
+*	*rline:R1
+8g	Beau
+16a	fa-
+16b/	-lu-
+!!LO:PB:g=original
+=8	=8
+4a	-ron
+8g	ma
+16aL	don-
+16bJ	.
+=9	=9
+8a	-dain[e],
+*	*rline:R2
+16gL	O
+16f#J	.
+8e	gai!
+16a	Fa-
+16a	-lu-
+=10	=10
+4a	-ron
+8b/	ma
+16aL	don-
+16gJ	.
+=11	=11
+4g	-dé.
+=12	=12
+==	==
+*-	*-
+!!!EED1: Samuel Boone
+!!!EEV1: 2026/12/08
