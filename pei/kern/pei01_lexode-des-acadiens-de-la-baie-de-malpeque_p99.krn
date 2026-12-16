@@ -5,10 +5,11 @@
 !!!OTL@@FR: L'exode des Acadiens de la Baie de Malpèque
 !!!PTL@@FR: Complaintes acadiennes de l'Île-du-Prince-Édouard
 !!!OCL: Lacoursière, Luc; Ornstein, Lisa
+!!!ONB: Version D
 !!!MPN: Arsenault, Marie-Louise
-!!!RLC: Prince, Mont-Carmel, Île-du-Prince-Édouard
+!!!RLC: Prince, Mont-Carmel, Île-du-Prince-Édouard, Canada
 !!!RDT: 1957/07/25
-!!RT#: 3356
+!!!RT#: 3356
 !!!PED: Arsenault, George
 !!!PPR: Les Éditions Leméac, Inc.
 !!!PPP: Montréal, Québec
@@ -20,11 +21,12 @@
 *k[f#]	*
 *G:	*
 *M6/8	*
-!!LO:TX:a:t=([quarter.]=92)
+*MM92	*
 *>Part A	*>Part A
-*	*v:1
+*	*v:9
 *	*pline:1
 =|:	=|:
+!!LO:TX:a:t=([quarter.]=92)
 {8.d	Dieu
 16B	qui
 8d	ne
@@ -44,7 +46,7 @@
 4r}	.
 *	*pline:2
 !	!original:c'est
-8b	C'est
+{8b	C'est
 8dd	en
 8b	al-
 !!LO:PB:g=original
@@ -58,13 +60,13 @@
 8e	che-
 =4	=4
 *M7/8	*
-8d	-val.
+8d}	-val.
 *	*rp:a
 *	*rf:al
 *	*rs:a
 4r	.
 *	*pline:3
-8g	Dans
+{8g	Dans
 4.g	un'
 =5	=5
 *M6/8	*
@@ -79,13 +81,13 @@
 8cc	é-
 !!LO:PB:g=original
 =7	=7
-4b	-crit,
+4b}	-crit,
 *	*rp:i
 *	*rf:i
 *	*rs:b
 *	*pline:4
 !	!original:chose
-8b	Cho-
+{8b	Cho-
 4a	-se
 8f#	sans
 =8	=8
@@ -103,21 +105,21 @@
 *	*rp:i
 *	*rf:i
 *	*rs:b
-4r	.
+4r}	.
 !!LO:PB:g=original
 =:|	=:|
 =|:	=|:
 *>Part B	*>Part B
 *M2/4	*
 *k[]	*
-*	*v:12
-*	*pline:45
-16c	Sa-
+*	*v:14
+*	*pline:5
+{16c	Sa-
 16e	-vez--
 16g	vous
 16g	qui
 =1	=1
-!	!original:à
+!	!sic original:à
 16g	c'qu'a
 16g	com-
 16e	-po-
@@ -129,9 +131,9 @@
 *	*rp:ɔ̃
 *	*rf:sɔ̃
 *	*rs:c
-16r	.
-*	*pline:46
-16f	C'est
+16r}	.
+*	*pline:6
+{16f	C'est
 16f	u-
 16d	-ne
 !!LO:PB:g=original
@@ -139,7 +141,7 @@
 8e	femm'
 16e	qu'en
 16c	sa-
-!	!original:-vant
+!	!sic original:-vant
 8d	-vait
 16c	la
 16B	le-
@@ -148,9 +150,9 @@
 *	*rp:ɔ̃
 *	*rf:sɔ̃
 *	*rs:c
-8r	.
-*	*pline:47
-8.g	C'est
+8r}	.
+*	*pline:7
+{8.g	C'est
 16g	Ju-
 =5	=5
 8g	-liet-
@@ -165,9 +167,9 @@
 *	*rp:ɛː
 *	*rf:ɛːm,ə
 *	*rs:d
-4r	.
-*	*pline:48
-8g	C'est
+4r}	.
+*	*pline:8
+{8g	C'est
 8g	Dieu
 =7	=7
 *M2/4	*
@@ -177,18 +179,18 @@
 8f	de
 =8	=8
 8e	mê-
-8d	-me,
+8d}	-me,
 *	*rp:ɛː
 *	*rf:ɛːm,ə
 *	*rs:d
-*	*pline:49
-16c	N'en
+*	*pline:9
+{16c	N'en
 16c	di-
 16c	-tes
 16e	ri-
 !!LO:PB:g=original
 =9	=9
-8g	-en
+8g	-en,
 !	!original:Laissez
 16g	lais-
 16g	-sez--
@@ -197,12 +199,12 @@
 !	!original:al'
 16f	a
 =10	=10
-4g	l'est,
-*	*rp:e
-*	*rf:e
-*	*rs:e
-*	*pline:50
-16f	Ell'
+4g}	l'est,
+*	*rp:ɛ
+*	*rf:ɛ
+*	*rs:e'
+*	*pline:10
+{16f	Ell'
 16a	a
 16f	les
 16f	cou-
@@ -214,12 +216,13 @@
 8B	don-
 !!LO:PB:g=original
 =12	=12
-4c	-nées.
+4c}	-nées.
 *	*rp:e
 *	*rf:e
 *	*rs:e
 =:|	=:|
 *-	*-
 !!!EED: Ève Poudrier
-!!!EEV: 2026/11/03
-!!!AGN-phoneme: The ending "est" is likely to have been sounded as /e/ rather than /ɛ/ as it is in modern pronunciation.
+!!!EEV: 2026/12/16
+!!!RNB: The ending "est" is likely to have been sounded as /e/ rather than /ɛ/ as it is in modern pronunciation.
+!!!RWG: The verse numbers are based on the editorial text by G. Arsenault; line numbers are given following the encoding editorial policy and are based on the text underlay and rhyming structure of this version.
