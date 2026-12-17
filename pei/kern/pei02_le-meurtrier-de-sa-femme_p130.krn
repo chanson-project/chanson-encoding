@@ -1,14 +1,14 @@
 !!!id: pei02
 !!!page: 130
 !!!COM: Anonymous
-!!!LYR:
+!!!LYR: Anonymous
 !!!OTL@@FR: Le meurtrier de sa femme
 !!!OTL-other: Version Q
 !!!PTL@@FR: Complaintes acadiennes de l'Île-du-Prince-Édouard
-!!!OCL: Bouthiller, R.; Labried, V.,
+!!!OCL: Bouthiller, R.; Labried, V.
 !!!OCL-trans: Ornstein, Lisa
 !!!MPN: Thomas Savoie (Richard), Éva
-!!!RLC: Bas-Néguac, Néguac, Northumbeland
+!!!RLC: Bas-Néguac, Néguac, Northumberland
 !!!RDT: 1976/08/15
 !!!RT#: 
 !!!PED: Arsenault, George
@@ -21,16 +21,16 @@
 *clefG2	*
 *k[b-e-]	*
 *c:	*
-!!LO:TX:a:t=([quarter]=126) Rubato
 =1	=1
 *	*pline:19
-8G	Les
+!!LO:TX:a:t=([quarter]=126) Rubato
+{8G	Les
 8c	en-
 8d	-fants
 8e-	tout's
 8f	en
-(8fq	pleurs
-4g)	.
+(8fq	.
+4g)	pleurs
 8g	s'en
 (16gL	vont
 16aJ)	.
@@ -38,11 +38,14 @@
 16f)	.
 16f	vil-
 4f	-lag'
-8r	.
+*	*rp:a
+*	*rf:x
+*	*rs:x
+8r}	.
 !!LO:PB:g=original
 =2	=2
 *	*pline:20
-(16e-L	C'est
+{(16e-L	C'est
 16cJ)	.
 8c	pour
 8d	cher-
@@ -54,16 +57,19 @@
 8e-	qu'est
 (8e-q	.
 8f)	dans
-8e-	c'est
+8e-	ces
 (8dq	.
 8c)	bois
 8c	per-
 4d	-due
-4r	.
+*	*rp:y
+*	*rf:x
+*	*rs:x
+4r}	.
 !!LO:PB:g=original
 =3	=3
 *	*pline:21
-8d	Le
+{8d	Le
 4f	mond'
 8d	aus-
 8c	-si
@@ -73,11 +79,14 @@
 16c	-ler
 8d	la
 8d	cher-
-8d	-cher
+8d}	-cher
+*	*rp:e
+*	*rf:ʃe
+*	*rs:a
 !!LO:PB:g=original
 =4	=4
 *	*pline:22
-16e-	Le
+{16e-	Le
 16f	dé-
 4g	-mon
 16a	qui
@@ -89,9 +98,12 @@
 16d	te-
 4c	-nait
 16B-	ca-
-8.c	-chée.
+8.c	-chée.}
+*	*rp:e
+*	*rf:ʃe
+*	*rs:a
 ==	==
 *-	*-
 !!!EED: Ève Poudrier
-!!!EEV: 2026/10/31
+!!!EEV: 2026/12/17
 !!!RWG: Only appogiatura have been encoded; other ornamentation signs (mm. 1 and 3) were not encoded due to lack of information on their meaning.
