@@ -1,6 +1,8 @@
 !!!id: bc006
 !!!page: 12
-!!!COM: Anonymous (Folklore français)
+!!!COM: Anonymous
+!!!LYR: Anonymous
+!!!AST: Folklore français
 !!!PTR@@FR: Les 100 plus belles chansons
 !!!OTL@@FR: Gailonla, gai le rosier
 !!!PUB: La Bonne Chanson, inc.
@@ -9,8 +11,7 @@
 !!!SMA: 2012 Bibliothèque nationale du Québec; Biblothèque nationale du Canada
 !!!AGN-type: Chanson d'amour
 !!!AGN-Laforte: Chanson en laisse (avec refrain), 8:2(6+6), with répétition à cheval
-!!!AGN-rhyme: v:1,suivies (abab); v:2-8, monorhyme /i/
-!!!elisions: pline:1Ha, derrièr' = derrière; pline:4Ha, chant' = chante; pline:1Hb and 4Hb, added "t" for liaison ("a-t-un"); pline:7Hb, amèn'rait = amènerait
+!!!AGN-rhyme: monorhyme /i/
 **kern	**text	**text	**text	**text	**text	**text	**text	**text
 *clefG2	*	*	*	*	*	*	*	*
 *k[f#c#]	*	*	*	*	*	*	*	*
@@ -18,37 +19,34 @@
 !!LO:TX:a:t=Allegro non troppo
 *M3/8	*	*	*	*	*	*	*	*
 *	*v:1	*v:2	*v:3	*v:4	*v:5	*v:6	*v:7	*v:8
-*	*pline:1Ha	*pline:2Ha	*pline:3Ha	*pline:4Ha	*pline:5Ha	*pline:6Ha	*pline:7Ha	*pline:8Ha
+*	*pline:1h1	*pline:2h1r	*pline:3h1r	*pline:4h1r	*pline:5h1r	*pline:6h1r	*pline:7h1r	*pline:8H1r
 =1	=1	=1	=1	=1	=1	=1	=1	=1
 {{8a	Par	Le	Il	Il	Il	Il	Que	Je
 8a	der-	ros-	chant-	ne	n'est	est	don-	don-
 8a	-rièr'	-si-	-te	chant'	point	dans	-ne-	-ne-
 =2	=2	=2	=2	=2	=2	=2	=2	=2
-4b	chez	-gnol	pour	pas	dans	la	-riez-	-rais
+4b	chez	-gnol	pour	pas	dans	la	-riez--	-rais
 8a	ma	y	ces	pour	la	Hol-	-vous,	Ver-
 =3	=3	=3	=3	=3	=3	=3	=3	=3
 (4a	tan-	chan-	bel-	moi,	dan-	-lan-	bel-	-sail-
 8f#)}	-te,	-te	-les	.	-se,	-de,	-le,	-les,
-*	*rp:ã	*rp:ã	*rp:ɛ	*rp:a	*rp:ã	*rp:ã	*rp:ɛ	*rp:a
-*	*rf:ãt,ə	*rf:ãt,ə	*rf:ɛl,ə	*rf:wa	*rf:ãs,ə	*rf:ãd,ə	*rf:ɛl,ə	*rf:aj,ə
-*	*rs:a	*rs:a	*rs:d	*rs:e	*rs:f	*rs:g	*rs:d	*rs:h
 =4	=4	=4	=4	=4	=4	=4	=4	=4
-*	*pline:1Hb	*pline:2Hb	*pline:3Hb	*pline:4Hb	*pline:5Hb	*pline:6Hb	*pline:7Hb	*pline:8Hb
+*	*pline:1h2	*pline:2h2r	*pline:3h2r	*pline:4h2r	*pline:5h2r	*pline:6h2r	*pline:7h2r	*pline:8h2r
 {8a	Lui	Et	Qui	Car	Il	Les	Qui	Pa-
-8a	y a-t-	le	n'ont	j'en	est	Hol-	l'a-	-ris
-8a	-un	jour	pas	ai-	bien	-lan-	-mèn'-	et
+8a	y a-t--	le	n'ont	j'en	est	Hol-	l'a-	-ris
+8a	-un	jour	pas	ai-t--	bien	-lan-	-mèn'-	et
 !!LO:PB:g=original
 =5	=5	=5	=5	=5	=5	=5	=5	=5
-4b	bois	et	de	-t-un	loin	-dais	-rait	Saint-
+4b	bois	et	de	-un	loin	-dais	-rait	Saint--
 8a	jo-	la	ma-	jo-	d'i-	l'ont	i-	De-
 =6	=6	=6	=6	=6	=6	=6	=6	=6
 4a	-li;	nuit.	-ri.	-li.	-ci;	pris.	-ci?	-nis.
-*	*rp:i	*rp:ɥ	*rp:i	*rp:i	*rp:i	*rp:i	*rp:i	*rp:i
-*	*rf:li	*rf:ɥi	*rf:ʁi	*rf:li	*rf:si	*rf:ʁi	*rf:si	*rf:ni
-*	*rs:b1	*rs:b2	*rs:b3	*rs:b1	*rs:b4	*rs:b3	*rs:b4	*rs:b5
+*	*rp:i	*rp:i	*rp:i	*rp:i	*rp:i	*rp:i	*rp:i	*rp:i
+*	*rf:i	*rf:i	*rf:i	*rf:i	*rf:i	*rf:i	*rf:i	*rf:i
+*	*rs:a	*rs:a	*rs:a	*rs:a	*rs:a	*rs:a	*rs:a	*rs:a
 8r}	.	.	.	.	.	.	.	.
 =7	=7	=7	=7	=7	=7	=7	=7	=7
-*	*pline:2Ha	*pline:3Ha	*pline:4Ha	*pline:5Ha	*pline:6Ha	*pline:7Ha	*pline:8Ha	*pline:9Ha
+*	*pline:2h1	*pline:3h1	*pline:4h1	*pline:5h1	*pline:6h1	*pline:7h1	*pline:8h1	*pline:9h1
 {8a	Le	Il	Il	Il	Il	Que	Je	Et
 8a	ros-	chant-	ne	n'est	est	don-	don-	la
 8a	-si-	-te	chant'	point	dans	-ne-	-ne-	clai-
@@ -58,25 +56,25 @@
 =9	=9	=9	=9	=9	=9	=9	=9	=9
 (4a	chan-	bel-	moi,	dan-	-lan-	bel-	-sail-	-tai-
 8f#)	-te	-les	.	-se,	-de:	-le,	-les,	-ne
-*	*rp:ã	*rp:ɛ	*rp:a	*rp:ã	*rp:ã	*rp:ɛ	*rp:a	*rp:ɛ
-*	*rf:ãt,ə	*rf:ɛl,ə	*rf:wa	*rf:ãs,ə	*rf:ãd,ə	*rf:ɛl,ə	*rf:aj,ə	*rf:ɛn,ə
-*	*rs:a	*rs:d	*rs:e	*rs:f	*rs:g	*rs:d	*rs:h	*rs:i
 !!LO:PB:g=original
 =10	=10	=10	=10	=10	=10	=10	=10	=10
-*	*pline:2Hb	*pline:3Hb	*pline:4Hb	*pline:5Hb	*pline:6Hb	*pline:7Hb	*pline:8Hb	*pline:9Hb
+*	*pline:2h2	*pline:3h2	*pline:4h2	*pline:5h2	*pline:6h2	*pline:7h2	*pline:8h2	*pline:9h2
 8f#	Et	Qui	Car	Il	Les	Qui	Pa-	De
 8f#	le	n'ont	j'en	est	Hol-	l'a-	-ris	mon
 8f#	jour	pas	ai-	bien	-lan-	-mèn'-	et	jar-
 =11	=11	=11	=11	=11	=11	=11	=11	=11
-4a	et	de	-t-un	loin	-dais	-rait	Saint-	-din
+4a	et	de	-t-un	loin	-dais	-rait	Saint--	-din
 8f#	la	ma-	jo-	d'i-	l'ont	i-	De-	jo-
 =12	=12	=12	=12	=12	=12	=12	=12	=12
 4.e}}	nuit.	-ri	-li.	-ci	pris.	-ci?	-nis.	-li.
-*	*rp:ɥ	*rp:i	*rp:i	*rp:i	*rp:i	*rp:i	*rp:i	*rp:i
-*	*rf:ɥi	*rf:ʁi	*rf:li	*rf:si	*rf:ʁi	*rf:si	*rf:ni	*rf:li
-*	*rs:b2	*rs:b3	*rs:b1	*rs:b4	*rs:b3	*rs:b4	*rs:b5	*rs:b1
+*	*rp:i	*rp:i	*rp:i	*rp:i	*rp:i	*rp:i	*rp:i	*rp:i
+*	*rf:i	*rf:i	*rf:i	*rf:i	*rf:i	*rf:i	*rf:i	*rf:i
+*	*rs:a	*rs:a	*rs:a	*rs:a	*rs:a	*rs:a	*rs:a	*rs:a
 =||13	=||13	=||13	=||13	=||13	=||13	=||13	=||13	=||13
 *>Refrain	*>Refrain	*>Refrain	*>Refrain	*>Refrain	*>Refrain	*>Refrain	*>Refrain	*>Refrain
+*	*rline:R1h1	*	*	*	*	*	*	*
+*	*refrain	*	*	*	*	*	*	*
+*	*italic	*	*	*	*	*	*	*
 !!LO:TX:a:B:t=Refrain
 {4d	Gai	.	.	.	.	.	.	.
 8f#	lon	.	.	.	.	.	.	.
@@ -90,6 +88,7 @@
 =16	=16	=16	=16	=16	=16	=16	=16	=16
 4.a	-sier,	.	.	.	.	.	.	.
 =17	=17	=17	=17	=17	=17	=17	=17	=17
+*	*rline:R1h2	*	*	*	*	*	*	*
 8g	Du	.	.	.	.	.	.	.
 8g	jo-	.	.	.	.	.	.	.
 8g	-li	.	.	.	.	.	.	.
@@ -103,7 +102,7 @@
 8r}	.	.	.	.	.	.	.	.
 ==	==	==	==	==	==	==	==	==
 *-	*-	*-	*-	*-	*-	*-	*-	*-
-!!!EED: Jason Lau
-!!!EEV: 2025/May/13
-!!!EED: Ève Poudrier
-!!!EEV: 2025/July/01
+!!!EED1: Jason Lau
+!!!EEV1: 2025/05/13
+!!!EED2: Ève Poudrier
+!!!EEV2: 2026/12/21
