@@ -19,7 +19,7 @@
 *	*v:1	*v:2
 *	*pline:1	*pline:2r
 *^	*	*
-4r	8r	.	.
+{4r	8r	.	.
 .	8g	.	Un
 *v	*v	*	*
 8g	Mon	bon
