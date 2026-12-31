@@ -1,0 +1,101 @@
+!!!id: pei11
+!!!page: 203
+!!!COM: Anonymous
+!!!LYR: Anonymous
+!!!OTL@@FR: Jérôme Maillet
+!!!OTL-version: B
+!!!PTL@@FR: Complaintes acadiennes de l'Île-du-Prince-Édouard
+!!!PED: Arsenault, George
+!!!PPR: Les Éditions Leméac, Inc.
+!!!PPP: Montréal, Québec
+!!!PDT: 1980
+!!!YEN: Canada
+!!!YEM: Tous droits de traduction et d'adaptation, en totalité ou en partie, réservés pour tous les pays. La reproduction d'un extrait quelconque de ce livre, par quelque procédé que ce soit, tant électronique que mécanique, en particulier par photocopie et par microfilm, est interdite sans l'autorisation de l'auteur et l'éditeur.
+**kern	**text
+*clefG2	*
+*k[b-]	*
+*F:	*
+*M2/4	*
+*	*pline:1
+=0	=0
+!!LO:TX:a:t=([quarter]=96)
+!!LO:TX:a:t=(timbre&colon; Les amants séparés par le père et la mère.)
+8f	Par
+8g	un
+=1	=1
+4.a	jour,
+8a	hé-
+=2	=2
+4a	-las!
+(16aL	é-
+16b-J)	.
+8a	-tait
+=3	=3
+(8a	dans
+4g)	.
+8g	les
+=4	=4
+8g	bois,
+*	*pline:2
+8f	Il
+8e	a-
+8f	-bat-
+=5	=5
+4.g	-tait
+8g	un
+=6	=6
+8g	arbr'
+8e	il
+(16fL	a
+16gJ)	.
+8g	fait
+=7	=7
+4a	un
+(8dL	faux
+8eJ)	.
+!!LO:PB:g=original
+=8	=8
+4.e	pas,
+*	*pline:3
+8e	Mais
+=9	=9
+8f	ce
+8f	bra-
+8e	-ve
+8d	jeun'
+=10	=10
+4.f	homm'
+8a	cro-
+=11	=11
+(16aL	yait
+16gJ)	.
+8f	bien
+8e	d'é-
+8d	-vi-
+=12	=12
+4.a	-ter
+*	*pline:4
+8a	La
+=13	=13
+(16aL	chu-
+16gJ)	.
+8f	-te
+8e	de
+8d	cet
+!!LO:PB:g=original
+=14	=14
+8f	arbr'
+8e	qui
+(16fL	vient
+16gJ)	.
+8a	de
+=15	=15
+4f	l'é-
+4e	-cra-
+=16	=16
+4d;	ser.
+==	==
+*-	*-
+!!!EED1: Leo Geng
+!!!EEV1: 2026-12-30
+!!!RNB: Original tune is in Cb Major, in bass clef, starting with 8F-, 8G-, 4.A, 8A. glissando and that down arrow in measure 10 are not encoded. dotless fermata in the end encoded as dotted fermata. 
